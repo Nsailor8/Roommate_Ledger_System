@@ -1,0 +1,20 @@
+{
+  "name": "roommate-ledger",
+  "version": "1.0.0",
+  "description": "A ledger system to track expenses between roommates",
+  "main": "ledger.js",
+  "scripts": {
+    "start": "ts-node ledger.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "readline-sync": "^1.4.10"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/readline-sync": "^1.4.8",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
+

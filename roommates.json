@@ -1,0 +1,14 @@
+{
+  "roommates": [
+    {
+      "name": "Roommate1",
+      "email": "",
+      "phone": ""
+    },
+    {
+      "name": "Roommate2", 
+      "email": "",
+      "phone": ""
+    }
+  ]
+}
